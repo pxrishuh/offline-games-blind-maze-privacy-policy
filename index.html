@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Privacy Policy for the game published by Cypher." />
+  <title>Privacy Policy | Offline Games: Blind Maze</title>
+  <style>
+    :root{
+      --bg: #0b1220;
+      --card: rgba(255,255,255,0.06);
+      --card2: rgba(255,255,255,0.08);
+      --text: rgba(255,255,255,0.92);
+      --muted: rgba(255,255,255,0.72);
+      --faint: rgba(255,255,255,0.55);
+      --line: rgba(255,255,255,0.14);
+      --accent: #66d9ff;
+      --accent2: #9b8cff;
+      --ok: #63f2b3;
+      --warn: #ffcc66;
+      --radius: 16px;
+      --shadow: 0 20px 70px rgba(0,0,0,0.55);
+      --max: 980px;
+    }
+
+    *{ box-sizing: border-box; }
+    html, body { height: 100%; }
+    body{
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background:
+        radial-gradient(1000px 700px at 15% 10%, rgba(102,217,255,0.18), transparent 55%),
+        radial-gradient(900px 600px at 85% 15%, rgba(155,140,255,0.18), transparent 55%),
+        radial-gradient(900px 700px at 50% 110%, rgba(99,242,179,0.10), transparent 55%),
+        var(--bg);
+      line-height: 1.55;
+    }
+
+    a{ color: var(--accent); text-decoration: none; }
+    a:hover{ text-decoration: underline; }
+
+    header{
+      padding: 48px 18px 18px;
+    }
+
+    .wrap{
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    .hero{
+      border: 1px solid var(--line);
+      background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04));
+      box-shadow: var(--shadow);
+      border-radius: calc(var(--radius) + 6px);
+      overflow: hidden;
+    }
+
+    .hero-top{
+      padding: 28px 26px;
+      border-bottom: 1px solid var(--line);
+      background: linear-gradient(90deg, rgba(102,217,255,0.10), rgba(155,140,255,0.08), rgba(255,255,255,0.02));
+    }
+
+    .badge{
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.06);
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0.2px;
+    }
+
+    .dot{
+      width: 10px; height: 10px; border-radius: 999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 3px rgba(102,217,255,0.16);
+    }
+
+    h1{
+      margin: 14px 0 6px;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.3px;
+    }
+
+    .sub{
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 70ch;
+    }
+
+    .meta{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      margin-top: 18px;
+      color: var(--faint);
+      font-size: 13px;
+    }
+
+    .pill{
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      padding: 7px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(0,0,0,0.10);
+    }
+
+    .pill strong{ color: var(--text); font-weight: 600; }
+
+    main{
+      padding: 18px 18px 56px;
+    }
+
+    .content{
+      padding: 8px 26px 26px;
+    }
+
+    h2{
+      margin: 26px 0 10px;
+      font-size: 18px;
+      letter-spacing: -0.1px;
+    }
+
+    p{ margin: 10px 0; color: var(--muted); }
+
+    ul{ margin: 10px 0 10px 22px; color: var(--muted); }
+    li{ margin: 7px 0; }
+
+    .grid{
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 860px){
+      .grid{ grid-template-columns: 1fr 1fr; }
+    }
+
+    .card{
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.05);
+      padding: 16px;
+    }
+
+    .card h3{
+      margin: 0 0 6px;
+      font-size: 15px;
+      letter-spacing: -0.1px;
+    }
+
+    .card p{ margin: 0; font-size: 14px; color: var(--muted); }
+
+    .note{
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,204,102,0.35);
+      background: rgba(255,204,102,0.08);
+      color: rgba(255,255,255,0.82);
+      font-size: 14px;
+    }
+
+    .note strong{ color: var(--warn); font-weight: 650; }
+
+    .divider{
+      height: 1px;
+      background: var(--line);
+      margin: 22px 0;
+    }
+
+    .toc{
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    @media (min-width: 860px){
+      .toc{ grid-template-columns: 1fr 1fr; }
+    }
+
+    .toc a{
+      display: block;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,0.04);
+      color: var(--muted);
+    }
+
+    .toc a:hover{
+      background: rgba(255,255,255,0.07);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    footer{
+      padding: 0 18px 40px;
+      color: var(--faint);
+      font-size: 13px;
+    }
+
+    .footer-card{
+      max-width: var(--max);
+      margin: 0 auto;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255,255,255,0.04);
+      padding: 14px 16px;
+    }
+
+    .mono{
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.95em;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap hero" role="banner" aria-label="Privacy Policy Header">
+      <div class="hero-top">
+        <span class="badge"><span class="dot" aria-hidden="true"></span> Production Privacy Policy</span>
+        <h1>Privacy Policy</h1>
+        <p class="sub">
+          This Privacy Policy explains how <strong>Cypher</strong> (“we”, “us”, “our”) handles information when you use our game
+          <strong>Offline Games: Blind Maze</strong> (the “App”), including when distributed via the Microsoft Store.
+        </p>
+
+        <div class="meta" aria-label="Policy metadata">
+          <span class="pill"><strong>Publisher:</strong> Cypher</span>
+          <span class="pill"><strong>Contact:</strong> <a href="mailto:cypherzw@gmail.com" class="mono">cypherzw@gmail.com</a></span>
+          <span class="pill"><strong>Effective date:</strong> <span id="effectiveDate">January 8, 2026</span></span>
+          <span class="pill"><strong>Last updated:</strong> <span id="lastUpdated">January 8, 2026</span></span>
+        </div>
+
+        <div class="toc" aria-label="Table of contents">
+          <a href="#summary">1. Summary</a>
+          <a href="#information-we-collect">2. Information We Collect</a>
+          <a href="#how-we-use">3. How We Use Information</a>
+          <a href="#sharing">4. Sharing & Disclosure</a>
+          <a href="#retention">5. Data Retention</a>
+          <a href="#security">6. Security</a>
+          <a href="#children">7. Children’s Privacy</a>
+          <a href="#your-rights">8. Your Choices & Rights</a>
+          <a href="#third-party">9. Third-Party Services</a>
+          <a href="#changes">10. Changes to This Policy</a>
+          <a href="#contact">11. Contact</a>
+        </div>
+      </div>
+
+      <div class="content" role="main">
+        <section id="summary" aria-label="Summary">
+          <h2>1. Summary</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>Designed to be privacy-forward</h3>
+              <p>
+                The App is intended to work offline. We aim to minimize data collection and only use information that is
+                necessary to provide, maintain, and improve the App.
+              </p>
+            </div>
+            <div class="card">
+              <h3>Store and platform diagnostics</h3>
+              <p>
+                Depending on your device and store settings, the Microsoft Store and the Windows platform may collect
+                diagnostics and usage data. We do not control data collected by Microsoft.
+              </p>
+            </div>
+            <div class="card">
+              <h3>No sale of personal data</h3>
+              <p>
+                We do not sell your personal data. If we share data with service providers, it is for operating or improving
+                the App and subject to appropriate safeguards.
+              </p>
+            </div>
+            <div class="card">
+              <h3>You remain in control</h3>
+              <p>
+                If optional analytics or crash reporting are enabled, you may be able to control them through device settings,
+                in-app settings (if provided), or Microsoft/Windows settings.
+              </p>
+            </div>
+          </div>
+
+          <div class="note" role="note">
+            <strong>Important:</strong> If you add features such as online multiplayer, accounts, ads, or third-party analytics,
+            you must update this policy to reflect the new data flows before publishing updates.
+          </div>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="information-we-collect" aria-label="Information We Collect">
+          <h2>2. Information We Collect</h2>
+          <p>
+            The information handled by the App depends on the features you use and the settings on your device. We strive to
+            keep collection limited.
+          </p>
+
+          <h3 style="margin:16px 0 6px; font-size:15px;">2.1 Information you provide</h3>
+          <ul>
+            <li>
+              <strong>Support requests:</strong> If you email us, we receive the information you include (such as your email address,
+              message content, and any attachments).
+            </li>
+          </ul>
+
+          <h3 style="margin:16px 0 6px; font-size:15px;">2.2 Information collected automatically</h3>
+          <p>
+            The App may handle limited technical information to function correctly and to diagnose crashes. Examples include:
+          </p>
+          <ul>
+            <li>
+              <strong>Device and app diagnostics:</strong> crash logs, error codes, app version, device model, OS version, language,
+              and approximate performance metrics.
+            </li>
+            <li>
+              <strong>Usage information (if enabled):</strong> general interaction events such as session start/stop, feature usage,
+              and basic gameplay telemetry (e.g., level progression), typically in aggregated form.
+            </li>
+          </ul>
+
+          <p>
+            If the App does not include analytics or crash reporting libraries, then any diagnostics you see may be collected by
+            the operating system or the Microsoft Store rather than the App itself.
+          </p>
+
+          <h3 style="margin:16px 0 6px; font-size:15px;">2.3 Information stored on your device</h3>
+          <ul>
+            <li>
+              <strong>Local game data:</strong> settings, preferences, saved progress, and other gameplay state may be stored locally
+              on your device to support offline play.
+            </li>
+          </ul>
+
+          <h3 style="margin:16px 0 6px; font-size:15px;">2.4 Sensitive information</h3>
+          <p>
+            We do not intend to collect sensitive personal data (such as precise location, health information, or biometric data).
+            Please do not include sensitive data in support emails.
+          </p>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="how-we-use" aria-label="How We Use Information">
+          <h2>3. How We Use Information</h2>
+          <p>We use information for the following purposes:</p>
+          <ul>
+            <li><strong>Provide and operate the App</strong> (e.g., saving preferences and progress locally).</li>
+            <li><strong>Debug and improve stability</strong> (e.g., diagnosing crashes and performance issues).</li>
+            <li><strong>Respond to support</strong> (e.g., answering questions you email to us).</li>
+            <li><strong>Comply with legal obligations</strong> when required.</li>
+          </ul>
+
+          <p>
+            If we process information based on consent (for example, optional analytics), you may withdraw consent using the
+            relevant in-app or platform settings where available.
+          </p>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="sharing" aria-label="Sharing and Disclosure">
+          <h2>4. Sharing & Disclosure</h2>
+          <p>
+            We do not sell personal data. We may share limited information in the following circumstances:
+          </p>
+          <ul>
+            <li>
+              <strong>Service providers:</strong> If we use crash reporting or analytics providers, they may process diagnostics or
+              usage data on our behalf to help us operate and improve the App.
+            </li>
+            <li>
+              <strong>Legal and safety:</strong> If required by law, regulation, legal process, or to protect rights, safety, and
+              security.
+            </li>
+            <li>
+              <strong>Business changes:</strong> If we are involved in a merger, acquisition, or asset sale, information may be
+              transferred as part of that transaction, subject to appropriate safeguards.
+            </li>
+          </ul>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="retention" aria-label="Data Retention">
+          <h2>5. Data Retention</h2>
+          <ul>
+            <li>
+              <strong>Local data:</strong> Game settings and progress stored on your device remain there until you delete the App,
+              clear the App’s storage, or reset your device.
+            </li>
+            <li>
+              <strong>Support communications:</strong> Emails you send us may be retained as long as needed to respond and maintain
+              records of support interactions.
+            </li>
+            <li>
+              <strong>Diagnostics/analytics (if used):</strong> Retention periods depend on the provider and configuration; we aim to
+              keep retention no longer than necessary for debugging and improvement.
+            </li>
+          </ul>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="security" aria-label="Security">
+          <h2>6. Security</h2>
+          <p>
+            We implement reasonable technical and organizational measures designed to protect information from unauthorized access,
+            loss, misuse, or alteration. However, no method of transmission or storage is completely secure, and we cannot guarantee
+            absolute security.
+          </p>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="children" aria-label="Children's Privacy">
+          <h2>7. Children’s Privacy</h2>
+          <p>
+            The App is a game intended for a general audience. We do not knowingly collect personal information from children.
+            If you believe a child has provided personal information to us via support email, please contact us so we can take
+            appropriate steps to delete it.
+          </p>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="your-rights" aria-label="Your Choices and Rights">
+          <h2>8. Your Choices & Rights</h2>
+          <p>
+            Depending on your location and applicable law, you may have rights regarding your personal information (such as access,
+            deletion, correction, or objection). To make a request, contact us using the details below.
+          </p>
+          <ul>
+            <li>
+              <strong>Manage diagnostics:</strong> You may be able to control certain diagnostics sharing via Windows and Microsoft
+              Store settings.
+            </li>
+            <li>
+              <strong>Delete local data:</strong> You can remove local game data by uninstalling the App or clearing its storage
+              through your device settings.
+            </li>
+            <li>
+              <strong>Support email:</strong> If you contact us, you may request deletion of that correspondence, subject to legal
+              obligations and legitimate business needs.
+            </li>
+          </ul>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="third-party" aria-label="Third-Party Services">
+          <h2>9. Third-Party Services</h2>
+          <p>
+            The App may be distributed through the Microsoft Store and run on Microsoft Windows. Microsoft may collect information
+            according to its own policies and settings. If the App uses third-party SDKs (e.g., crash reporting, analytics),
+            those providers may also process information as described in their respective privacy policies.
+          </p>
+          <p>
+            We recommend reviewing the privacy documentation for your platform and any third-party services you use.
+          </p>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="changes" aria-label="Changes to This Policy">
+          <h2>10. Changes to This Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time. If we make material changes, we will update the “Last updated”
+            date above and, where appropriate, provide additional notice within the App or on the store listing.
+          </p>
+        </section>
+
+        <div class="divider" role="separator" aria-hidden="true"></div>
+
+        <section id="contact" aria-label="Contact">
+          <h2>11. Contact</h2>
+          <p>
+            If you have any questions or requests regarding this Privacy Policy, contact:
+          </p>
+          <p>
+            <strong>Cypher</strong><br/>
+            Email: <a href="mailto:cypherzw@gmail.com" class="mono">cypherzw@gmail.com</a>
+          </p>
+
+          <div class="note" role="note">
+            <strong>Publishing tip (Microsoft Store):</strong> If your store listing requires a privacy policy URL, host this file
+            on a public HTTPS page (for example, GitHub Pages) and link to it in Partner Center.
+          </div>
+        </section>
+      </div>
+    </div>
+  </header>
+
+  <footer>
+    <div class="footer-card wrap" role="contentinfo">
+      <div>
+        © <span id="year"></span> Cypher. All rights reserved.
+      </div>
+      <div style="margin-top:6px;">
+        This page is provided for informational purposes and is intended to be used as your app’s published privacy policy.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Set the year automatically (safe for a static policy page).
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // If you'd like auto-dated policy metadata, uncomment below:
+    // const d = new Date();
+    // const opts = { year: "numeric", month: "long", day: "numeric" };
+    // document.getElementById("effectiveDate").textContent = d.toLocaleDateString(undefined, opts);
+    // document.getElementById("lastUpdated").textContent = d.toLocaleDateString(undefined, opts);
+  </script>
+</body>
+</html>
